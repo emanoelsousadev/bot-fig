@@ -5,9 +5,12 @@ npm-debug.log*
 # Sessao/credenciais do WhatsApp (Baileys) - NUNCA versionar
 bot-figurinhas-bridge/sessao_auth/
 bot-figurinhas-bridge/sessao_auth_backup/
+# Qualquer outra pasta de sessao (backups, ou criada ao rodar de outra pasta)
+sessao_auth*/
 
 # Imagens recebidas de usuarios via WhatsApp
 bot-figurinhas-bridge/imagens_recebidas/
+bot-figurinhas-bridge/figurinhas_capturadas/
 
 # Arquivos temporarios de conversao
 temp_conversao/
